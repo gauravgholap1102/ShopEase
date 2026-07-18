@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopEase - Discover modern, premium quality lifestyle goods, electronics, fashion, and decor. Shop online with smooth, secure checkout.">
+    <title>ShopEase - Premium E-Commerce Store</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Inline Theme Initializer to Prevent Flash -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("shopease_theme");
+            if (savedTheme === "dark") {
+                document.body.classList.add("dark-mode");
+            }
+        })();
+    </script>
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo" id="header-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                Shop<span>Ease</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="action-btn" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                
+                <!-- Cart Button -->
+                <a href="cart.html" class="action-btn" id="cart-btn" aria-label="View Shopping Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span id="cart-count-badge" style="display: none;">0</span>
+                </a>
+
+                <!-- Mobile Menu Hamburger Toggler -->
+                <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-tag">New Collection 2026</span>
+                <h1 class="hero-title">Experience <span>Premium</span> Living</h1>
+                <p class="hero-desc">Discover our curated selection of top-tier electronics, modern apparel, active fitness gear, and minimalist Scandinavian home decor built for style and comfort.</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Shop Now</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-bg-blur-1"></div>
+                <div class="hero-image-wrapper">
+                    <img src="images/hero.jpg" alt="ShopEase Premium Products Collection">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Find precisely what you need from our beautifully organized catalog of premium products.</p>
+            
+            <div class="categories-grid">
+                <!-- Category 1 -->
+                <div class="category-card">
+                    <img src="images/electronics.jpg" alt="Electronics Category" loading="lazy">
+                    <div class="category-overlay">
+                        <h3>Electronics</h3>
+                        <a href="products.html?category=electronics" class="category-link">
+                            Explore Catalog
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="category-card">
+                    <img src="images/fashion.jpg" alt="Fashion Category" loading="lazy">
+                    <div class="category-overlay">
+                        <h3>Fashion</h3>
+                        <a href="products.html?category=fashion" class="category-link">
+                            Explore Catalog
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="category-card">
+                    <img src="images/decor.jpg" alt="Home Decor Category" loading="lazy">
+                    <div class="category-overlay">
+                        <h3>Home Decor</h3>
+                        <a href="products.html?category=home-decor" class="category-link">
+                            Explore Catalog
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="category-card">
+                    <img src="images/sports.jpg" alt="Sports Category" loading="lazy">
+                    <div class="category-overlay">
+                        <h3>Sports & Fitness</h3>
+                        <a href="products.html?category=sports" class="category-link">
+                            Explore Catalog
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section featured">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Have a look at our highly sought-after new arrivals designed to enhance your lifestyle.</p>
+            
+            <div class="products-grid" id="featured-products-grid">
+                <!-- Loaded dynamically by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="section best-sellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <p class="section-subtitle">Top customer ratings and community favorites. Don't miss these amazing items.</p>
+            
+            <div class="products-grid" id="best-sellers-grid">
+                <!-- Loaded dynamically by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">Customer Testimonials</h2>
+            <p class="section-subtitle">Hear what our satisfied community members have to say about the ShopEase experience.</p>
+            
+            <div class="testimonials-slider">
+                <div class="testimonials-track">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-card">
+                        <img src="images/fashion.jpg" alt="Sarah J." class="testimonial-img">
+                        <p class="testimonial-quote">"ShopEase is by far the best shopping experience I've had. The attention to detail, premium quality, and lightning-fast customer support are absolutely top-tier."</p>
+                        <h4 class="testimonial-author">Sarah J.</h4>
+                        <span class="testimonial-role">Verified Buyer</span>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-card">
+                        <img src="images/electronics.jpg" alt="David K." class="testimonial-img">
+                        <p class="testimonial-quote">"I was amazed by the aesthetic quality of my headphones. ShopEase's delivery was incredibly quick, and the packaging was absolutely beautiful."</p>
+                        <h4 class="testimonial-author">David K.</h4>
+                        <span class="testimonial-role">Tech Enthusiast</span>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-card">
+                        <img src="images/decor.jpg" alt="Elena R." class="testimonial-img">
+                        <p class="testimonial-quote">"Finding minimalist decor can be tough, but ShopEase's curated collection made it incredibly easy. My living room has never looked better."</p>
+                        <h4 class="testimonial-author">Elena R.</h4>
+                        <span class="testimonial-role">Home Designer</span>
+                    </div>
+                </div>
+                
+                <div class="testimonials-nav">
+                    <button class="action-btn" id="testimonial-prev" aria-label="Previous Testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                    </button>
+                    <button class="action-btn" id="testimonial-next" aria-label="Next Testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter">
+        <div class="container">
+            <h2 class="section-title">Subscribe to our Newsletter</h2>
+            <p class="section-subtitle">Stay updated on exclusive promotions, seasonal sales, new product drops, and design tips.</p>
+            
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo mb-4">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        Shop<span>Ease</span>
+                    </a>
+                    <p>Elevating your daily lifestyle with curated premium products across fashion, tech gear, home decor, and athletic fitness accessory lines.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Twitter">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=electronics">Electronics</a></li>
+                        <li><a href="products.html?category=fashion">Fashion</a></li>
+                        <li><a href="products.html?category=home-decor">Home Decor</a></li>
+                        <li><a href="products.html?category=sports">Sports & Fitness</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>Email: support@shopease.com</li>
+                        <li>Phone: +1 (555) 019-2834</li>
+                        <li>Address: 100 Innovation Way, Suite 300, Tech City</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopEase. All rights reserved.</p>
+                <p>Designed with ❤️ for premium portfolios</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" aria-label="Scroll back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+
+    <!-- Global Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
